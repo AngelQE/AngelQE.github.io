@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-auZIkv6yt9NuBWkKT9ikgc2in6CniFaMuj6Tc21VZGM=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data:; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob:; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-zzxVvWCsc5NzR6wAcIfDs0GsvwK9lZNJdRRR4Cwydkc=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data:; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob: https://mlcuxppfifnoqnmbgezi.supabase.co; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
 
     <meta charset="UTF-8" />
     <meta
@@ -11,7 +11,7 @@
     <script>
       // Tema antes de dibujar nada, para que no haya un destello del color equivocado
       if (!location.pathname.startsWith('/pantalla')) {
-        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^\/(clips|descargar|manual)/.test(location.pathname) ? 'oscuro' : 'claro'
+        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^(\/en)?\/(clips|descargar|manual)/.test(location.pathname) ? 'oscuro' : 'claro'
         // Lo mismo con las preferencias de accesibilidad (ver lib/accesibilidad.ts)
         try {
           var p = JSON.parse(localStorage.getItem('accesibilidad')) || { contraste: matchMedia('(prefers-contrast: more)').matches }
@@ -22,11 +22,22 @@
     </script>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="description" content="Pasa un trozo de tu directo a 1080 × 1920 para TikTok, Shorts y Reels, gratis y sin subirlo." />
-    <title>Convertir video horizontal a vertical</title><link rel="canonical" href="https://angelqe.github.io/herramientas/vertical" />
-    <script type="module" crossorigin src="/assets/index-CYTJKkyb.js"></script>
+    <title>Convertir video horizontal a vertical</title><link rel="canonical" href="https://angelqe.github.io/herramientas/vertical" /><link rel="alternate" hreflang="es" href="https://angelqe.github.io/herramientas/vertical" /><link rel="alternate" hreflang="en" href="https://angelqe.github.io/en/herramientas/vertical" /><link rel="alternate" hreflang="x-default" href="https://angelqe.github.io/herramientas/vertical" />
+    <script type="module" crossorigin src="/assets/index-Dga52hgb.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-WkwZ5CU-.js">
-    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-CkXRJ162.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DDRxRTBL.css">
+    <link rel="modulepreload" crossorigin href="/assets/idioma-CZSkt_B9.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BZi9cxqW.js">
+    <link rel="modulepreload" crossorigin href="/assets/piezas-CdSwliXQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/volume-2-lXyDkz-k.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-BFd3Mj1n.js">
+    <link rel="modulepreload" crossorigin href="/assets/accesibilidad-CQT0hYCF.js">
+    <link rel="modulepreload" crossorigin href="/assets/producto-NiDc0SEm.js">
+    <link rel="modulepreload" crossorigin href="/assets/Accesibilidad-BzA2bhGl.js">
+    <link rel="modulepreload" crossorigin href="/assets/Escena-VDPWCzh5.js">
+    <link rel="modulepreload" crossorigin href="/assets/play--G0YpbRt.js">
+    <link rel="modulepreload" crossorigin href="/assets/square-KbUuWLlI.js">
+    <link rel="modulepreload" crossorigin href="/assets/CuentaVista-BlOJAqZz.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-C33cq0s6.css">
     <link rel="preload" as="font" type="font/woff2" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" crossorigin="">
   </head>
   <body>
