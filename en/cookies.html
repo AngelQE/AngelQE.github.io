@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-zzxVvWCsc5NzR6wAcIfDs0GsvwK9lZNJdRRR4Cwydkc=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data: https://mlcuxppfifnoqnmbgezi.supabase.co; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob: https://mlcuxppfifnoqnmbgezi.supabase.co; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-LmhTshck64Wa967CbKdaYkPU7UoxvPrvbPl60kof/eg=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data: https://mlcuxppfifnoqnmbgezi.supabase.co; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob: https://mlcuxppfifnoqnmbgezi.supabase.co; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
 
     <meta charset="UTF-8" />
     <meta
@@ -11,7 +11,7 @@
     <script>
       // Tema antes de dibujar nada, para que no haya un destello del color equivocado
       if (!location.pathname.startsWith('/pantalla')) {
-        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^(\/en)?\/(clips|descargar|manual)/.test(location.pathname) ? 'oscuro' : 'claro'
+        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^(\/en)?\/(clips|descargar|manual|preguntas|soporte)/.test(location.pathname) ? 'oscuro' : 'claro'
         // Lo mismo con las preferencias de accesibilidad (ver lib/accesibilidad.ts)
         try {
           var p = JSON.parse(localStorage.getItem('accesibilidad')) || { contraste: matchMedia('(prefers-contrast: more)').matches }
@@ -23,22 +23,22 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="description" content="This website doesn&#x27;t use cookies. What is stored in your browser and how to delete it." />
     <title>Cookie policy</title><link rel="canonical" href="https://angelqe.github.io/en/cookies" /><link rel="alternate" hreflang="es" href="https://angelqe.github.io/cookies" /><link rel="alternate" hreflang="en" href="https://angelqe.github.io/en/cookies" /><link rel="alternate" hreflang="x-default" href="https://angelqe.github.io/cookies" />
-    <script type="module" crossorigin src="/assets/index-EubFgoOv.js"></script>
+    <script type="module" crossorigin src="/assets/index-FGs3MpJk.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-WkwZ5CU-.js">
-    <link rel="modulepreload" crossorigin href="/assets/idioma-B4EbDgE1.js">
+    <link rel="modulepreload" crossorigin href="/assets/idioma-CLw3Qyrg.js">
     <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BZi9cxqW.js">
-    <link rel="modulepreload" crossorigin href="/assets/piezas-Bi8pGoIx.js">
-    <link rel="modulepreload" crossorigin href="/assets/volume-2-Cje-IjZZ.js">
-    <link rel="modulepreload" crossorigin href="/assets/x-NPO3DvwL.js">
-    <link rel="modulepreload" crossorigin href="/assets/accesibilidad-Bf0UtARN.js">
-    <link rel="modulepreload" crossorigin href="/assets/producto-BYLFgXZp.js">
-    <link rel="modulepreload" crossorigin href="/assets/Accesibilidad-C2e_NTIf.js">
-    <link rel="modulepreload" crossorigin href="/assets/Escena-CNCTt19q.js">
-    <link rel="modulepreload" crossorigin href="/assets/play-Cv2BoCt5.js">
-    <link rel="modulepreload" crossorigin href="/assets/square-DX7UilJn.js">
-    <link rel="modulepreload" crossorigin href="/assets/contenido-BtQmb83I.js">
-    <link rel="modulepreload" crossorigin href="/assets/CuentaVista-DhJYb57D.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-Cf6Sig8c.css">
+    <link rel="modulepreload" crossorigin href="/assets/piezas-DcDyMyxy.js">
+    <link rel="modulepreload" crossorigin href="/assets/volume-2-D2XpRLOE.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-C55MukfN.js">
+    <link rel="modulepreload" crossorigin href="/assets/accesibilidad-B0jwBNeL.js">
+    <link rel="modulepreload" crossorigin href="/assets/producto-CgwHb6bp.js">
+    <link rel="modulepreload" crossorigin href="/assets/Accesibilidad-BMLJazR7.js">
+    <link rel="modulepreload" crossorigin href="/assets/Escena-8y77b3Fc.js">
+    <link rel="modulepreload" crossorigin href="/assets/play-nfEuha9H.js">
+    <link rel="modulepreload" crossorigin href="/assets/square-CP3ZQU4e.js">
+    <link rel="modulepreload" crossorigin href="/assets/contenido-eBgZJn_5.js">
+    <link rel="modulepreload" crossorigin href="/assets/CuentaVista-DXxVEeD7.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-C-wK2lLE.css">
     <link rel="preload" as="font" type="font/woff2" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" crossorigin="">
   </head>
   <body>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-LmhTshck64Wa967CbKdaYkPU7UoxvPrvbPl60kof/eg=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data: https://mlcuxppfifnoqnmbgezi.supabase.co; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob: https://mlcuxppfifnoqnmbgezi.supabase.co; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
+
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <script>
+      // Tema antes de dibujar nada, para que no haya un destello del color equivocado
+      if (!location.pathname.startsWith('/pantalla')) {
+        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^(\/en)?\/(clips|descargar|manual|preguntas|soporte)/.test(location.pathname) ? 'oscuro' : 'claro'
+        // Lo mismo con las preferencias de accesibilidad (ver lib/accesibilidad.ts)
+        try {
+          var p = JSON.parse(localStorage.getItem('accesibilidad')) || { contraste: matchMedia('(prefers-contrast: more)').matches }
+          for (var k in p) if (p[k] && p[k] !== 100 && p[k] !== 'auto') document.documentElement.dataset[k] = p[k]
+          if (/^(claro|oscuro)$/.test(p.colores) && !('app' in document.documentElement.dataset) && location.pathname !== '/clips/editor') document.documentElement.dataset.tema = p.colores
+        } catch (e) {}
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="Cómo pedir ayuda con Clipping IA: acceso, fallos, pagos e ideas. Te contesta una persona por correo." />
+    <title>Atención al cliente</title><link rel="canonical" href="https://angelqe.github.io/soporte" /><link rel="alternate" hreflang="es" href="https://angelqe.github.io/soporte" /><link rel="alternate" hreflang="en" href="https://angelqe.github.io/en/soporte" /><link rel="alternate" hreflang="x-default" href="https://angelqe.github.io/soporte" />
+    <script type="module" crossorigin src="/assets/index-FGs3MpJk.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-WkwZ5CU-.js">
+    <link rel="modulepreload" crossorigin href="/assets/idioma-CLw3Qyrg.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BZi9cxqW.js">
+    <link rel="modulepreload" crossorigin href="/assets/piezas-DcDyMyxy.js">
+    <link rel="modulepreload" crossorigin href="/assets/volume-2-D2XpRLOE.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-C55MukfN.js">
+    <link rel="modulepreload" crossorigin href="/assets/accesibilidad-B0jwBNeL.js">
+    <link rel="modulepreload" crossorigin href="/assets/producto-CgwHb6bp.js">
+    <link rel="modulepreload" crossorigin href="/assets/Accesibilidad-BMLJazR7.js">
+    <link rel="modulepreload" crossorigin href="/assets/Escena-8y77b3Fc.js">
+    <link rel="modulepreload" crossorigin href="/assets/play-nfEuha9H.js">
+    <link rel="modulepreload" crossorigin href="/assets/square-CP3ZQU4e.js">
+    <link rel="modulepreload" crossorigin href="/assets/contenido-eBgZJn_5.js">
+    <link rel="modulepreload" crossorigin href="/assets/CuentaVista-DXxVEeD7.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-C-wK2lLE.css">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" crossorigin="">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
