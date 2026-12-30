@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; &#39;sha256-LmhTshck64Wa967CbKdaYkPU7UoxvPrvbPl60kof/eg=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; blob: data: https://mlcuxppfifnoqnmbgezi.supabase.co; media-src &#39;self&#39; blob:; font-src &#39;self&#39; blob: data:; connect-src &#39;self&#39; blob: https://mlcuxppfifnoqnmbgezi.supabase.co; worker-src &#39;self&#39; blob:; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;self&#39;">
+
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <script>
+      // Tema antes de dibujar nada, para que no haya un destello del color equivocado
+      if (!location.pathname.startsWith('/pantalla')) {
+        document.documentElement.dataset.tema = 'app' in document.documentElement.dataset || /^(\/en)?\/(clips|descargar|manual|preguntas|soporte)/.test(location.pathname) ? 'oscuro' : 'claro'
+        // Lo mismo con las preferencias de accesibilidad (ver lib/accesibilidad.ts)
+        try {
+          var p = JSON.parse(localStorage.getItem('accesibilidad')) || { contraste: matchMedia('(prefers-contrast: more)').matches }
+          for (var k in p) if (p[k] && p[k] !== 100 && p[k] !== 'auto') document.documentElement.dataset[k] = p[k]
+          if (/^(claro|oscuro)$/.test(p.colores) && !('app' in document.documentElement.dataset) && location.pathname !== '/clips/editor') document.documentElement.dataset.tema = p.colores
+        } catch (e) {}
+      }
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="description" content="" />
+    <title>Stop getting promotions</title><meta name="robots" content="noindex" />
+    <script type="module" crossorigin src="/assets/index-rP71Toxn.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-WkwZ5CU-.js">
+    <link rel="modulepreload" crossorigin href="/assets/idioma-EzOK9VR7.js">
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-BZi9cxqW.js">
+    <link rel="modulepreload" crossorigin href="/assets/piezas-B737juGv.js">
+    <link rel="modulepreload" crossorigin href="/assets/book-open-text-eycOS_eU.js">
+    <link rel="modulepreload" crossorigin href="/assets/volume-2-BwKXcMp5.js">
+    <link rel="modulepreload" crossorigin href="/assets/x-ihQL1AdH.js">
+    <link rel="modulepreload" crossorigin href="/assets/accesibilidad-Ay_NaiqC.js">
+    <link rel="modulepreload" crossorigin href="/assets/producto-Bzk4Gr2e.js">
+    <link rel="modulepreload" crossorigin href="/assets/Accesibilidad-CHiDGNZo.js">
+    <link rel="modulepreload" crossorigin href="/assets/Escena-cZVhLbx6.js">
+    <link rel="modulepreload" crossorigin href="/assets/play-D7x331u-.js">
+    <link rel="modulepreload" crossorigin href="/assets/square-DMniQ_Nl.js">
+    <link rel="modulepreload" crossorigin href="/assets/contenido-BMZiouH7.js">
+    <link rel="modulepreload" crossorigin href="/assets/CuentaVista-Bqx84aZu.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CsCMAyp8.css">
+    <link rel="preload" as="font" type="font/woff2" href="/assets/archivo-latin-wdth-normal-DY7AcnAa.woff2" crossorigin="">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
